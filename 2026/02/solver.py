@@ -1,5 +1,3 @@
-from collections import defaultdict
-
 from aocd.models import Puzzle
 
 
